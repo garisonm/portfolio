@@ -1,33 +1,39 @@
-Garison Munene — Geospatial & Software Developer Portfolio
+# Garison Munene — Geospatial & Software Developer Portfolio
 
 A clean, responsive developer portfolio built with semantic HTML5 and CSS3 to showcase my projects in Geospatial Information Science (GIS), Remote Sensing, and Python development.
 
-🔗 Live Demo: https://garisonm.github.io/portfolio/
+🔗 **Live Demo:** [garisonm.github.io/portfolio](https://garisonm.github.io/portfolio/)
 
-📸 Preview
+---
 
+## 📸 Preview
+![Portfolio Preview](preview.png)
 
+---
 
-🛠️ Featured Projects
+## 🛠️ Featured Projects
+* **Nairobi Urban Green Space Analysis:** Interactive Sentinel-2 NDVI vegetation health dashboard across Nairobi's 17 constituencies built with Google Earth Engine & Leaflet.js.
+* **Nairobi Urban Heat Island (LST) & Vegetation Cooling Explorer:** Interactive thermal Remote Sensing and Web GIS dashboard quantifying Land Surface Temperature (LST) and its correlation with urban vegetation (NDVI) using Landsat 8 & 9 imagery.
+* **Personal Developer Portfolio:** Fast, accessible developer hub engineered from scratch using semantic HTML5, CSS Grid, and responsive design.
 
-• Nairobi NDVI Explorer: Remote sensing workflow assessing vegetation health and spatial distribution across Nairobi.
-• Nairobi Urban Heat Island (LST) & Vegetation Cooling Explorer: Interactive thermal remote sensing and Web GIS analysis quantifying Land Surface Temperature (LST) and its cooling correlation with urban vegetation.
-• Personal Developer Portfolio: A fast, accessible developer hub engineered from scratch using semantic HTML5, CSS Grid, and responsive design.
+---
 
-💻 Built With
+## 💻 Built With
+* **HTML5:** Semantic structure (`<header>`, `<main>`, `<section>`, `<article>`) for accessibility and clean document hierarchy.
+* **CSS3:** Responsive CSS Grid (`auto-fit` / `minmax`), Flexbox, and `:root` custom properties for a consistent dark developer theme.
 
-• HTML5: Semantic structure (<header>, <main>, <section>, <article>) for accessibility and clean document hierarchy.
-• CSS3: Responsive CSS Grid (auto-fit / minmax), Flexbox, and :root custom properties for a consistent dark developer theme.
+---
 
-🚀 Run Locally
+## 🚀 Run Locally
+1. Clone this repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Open `index.html` in any browser, or launch it using the **Live Server** extension in VS Code.
 
-1. Clone or download this repository:bash
-git clone https://garisonm.github.io/portfolio/
-Use code with caution.
-2. Open index.html in any browser, or launch it using the Live Server extension in VS Code.
+---
 
-📬 Connect
-
-• GitHub: @garisonm
-• LinkedIn: [www.linkedin.com/in/garison-munene698063365]
-• Email: garisonm26@gmail.com
+## 📬 Connect
+* **GitHub:** [@garisonm](https://github.com)
+* **LinkedIn:** [Garison Munene](https://linkedin.com)
+* **Email:** [garisonm26@gmail.com](mailto:garisonm26@gmail.com)
