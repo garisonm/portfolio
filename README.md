@@ -5,7 +5,7 @@ A clean, responsive developer portfolio built with semantic HTML5 and CSS3 to sh
 
 📸 Preview
 
-(Optional: Once your site is live, take a screenshot, upload it to your repo as preview.png, and uncomment the line below)
+
 
 🛠️ Featured Projects
 
