@@ -1,7 +1,8 @@
 Garison Munene — Geospatial & Software Developer Portfolio
 
 A clean, responsive developer portfolio built with semantic HTML5 and CSS3 to showcase my projects in Geospatial Information Science (GIS), Remote Sensing, and Python development.
-🔗 Live Demo: View Live Portfolio
+
+🔗 Live Demo: https://garisonm.github.io/portfolio/
 
 📸 Preview
 
